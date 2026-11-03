@@ -1,0 +1,8 @@
+{
+  "species": {
+    "Description": "species"
+  },
+  "source_code": {
+    "Description": "patient code used in the release"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "region": {
+    "Description": "source column Region (EL003_labels.xlsx, sheet atlas)"
+  },
+  "laterality": {
+    "Description": "source column Laterality"
+  },
+  "desikan": {
+    "Description": "source column Desikan (atlas label)"
+  },
+  "destrieux": {
+    "Description": "source column Destrieux (atlas label)"
+  },
+  "soz": {
+    "Description": "source column SOZ (1 = seizure-onset zone contact)"
+  }
+}

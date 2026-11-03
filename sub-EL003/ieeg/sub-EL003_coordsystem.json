@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "x/y/z as given in the source label table EL003_labels.xlsx (sheet 'atlas'); the space is not stated in the release (values consistent with a normalized/MNI-like space)."
+}

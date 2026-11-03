@@ -1,0 +1,23 @@
+{
+  "TaskName": "singlepulse",
+  "TaskDescription": "Single-pulse electrical stimulation of two bipolar SEEG contact pairs at varied intensities during baseline and after drug administration (Lepeu et al. 2024, probing hippocampal excitability / critical dynamics).",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "RecordingType": "epoched",
+  "EpochLength": 4.0,
+  "RecordingDuration": 1152.0,
+  "SEEGChannelCount": 60,
+  "ECOGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "iEEGReference": "bipolar (adjacent contacts, source label table)",
+  "iEEGGround": "n/a",
+  "ElectricalStimulation": true,
+  "ElectricalStimulationParameters": "single pulses on bipolar pairs (source column Int = intensity, mA); see events.tsv",
+  "SubjectArtefactDescription": "288 discontinuous 4-s epochs (-1..3 s around each pulse) concatenated in trial order; New Segment marker per epoch. Stimulation artefact present at 1 s in each epoch."
+}

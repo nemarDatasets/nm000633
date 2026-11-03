@@ -1,0 +1,45 @@
+{
+  "onset": {
+    "Description": "epoch start in the concatenated run",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "epoch length (4 s)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "single pulse + condition label (condition code 1/2/3 mapped to BL/Fuma/Benzo following the notebook's cond_labels list ['BM','BL','Fuma','Benzo'] indexed by code; inferred, not stated in a data dictionary)"
+  },
+  "sample": {
+    "Description": "0-based sample of the epoch start"
+  },
+  "pulse_time_in_epoch": {
+    "Description": "time of the stimulation pulse from the epoch start (epochs span -1..3 s around the pulse, notebook)",
+    "Units": "s"
+  },
+  "stim_index": {
+    "Description": "source column Stim (index of the stimulated bipolar pair)"
+  },
+  "stim_channel": {
+    "Description": "stimulated bipolar pair (channels.tsv name; source Stim used as 0-based index, verified by distance d == 0 for the stimulated pair)"
+  },
+  "intensity_mA": {
+    "Description": "source column Int (stimulation intensity)",
+    "Units": "mA"
+  },
+  "condition_code": {
+    "Description": "source column Condition"
+  },
+  "block": {
+    "Description": "source column Block"
+  },
+  "sleep": {
+    "Description": "source column Sleep (0 = awake)"
+  },
+  "clock_hour": {
+    "Description": "source column Hour (hour of day)"
+  },
+  "trial_index": {
+    "Description": "0-based trial index (axis 1 of EL003_EEG_Ph.npy, source column Num)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Name": "Single-pulse stimulation SEEG epochs, patient EL003 (Lepeu et al. 2024, figshare 25305238)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Gregory Lepeu"
+  ],
+  "HowToAcknowledge": "Cite Lepeu G. et al. (2024) The critical dynamics of hippocampal seizures, Nature Communications, doi:10.1038/s41467-024-50504-9, and figshare doi:10.6084/m9.figshare.25305238.v1.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.25305238.v1",
+    "https://doi.org/10.1038/s41467-024-50504-9"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.25305238.v1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "convert_co1103.py",
+      "Description": "close-out lane 2: EL003_EEG_Ph.npy -> one epoched BrainVision run"
+    },
+    {
+      "Name": "co1103_stage.py",
+      "Description": "Packaging of the close-out lane 2 BIDS conversion (Nov 2026) as a private NEMAR copy (README/licence text only; data files unchanged)."
+    }
+  ],
+  "Acknowledgements": "Private NEMAR copy of figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9. Not to be published."
+}
