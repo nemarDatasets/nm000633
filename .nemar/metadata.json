@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Gregory Lepeu": {
+      "orcid": "0009-0007-7241-6178"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.25305238.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-024-50504-9",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000633",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000633",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Single-pulse stimulation SEEG epochs, patient EL003 (Lepeu et al. 2024, figshare 25305238)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "132 MB (3 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Single-pulse electrical stimulation recordings from one epilepsy patient (EL003) with 60 bipolar stereo-EEG (SEEG) channels. The dataset contains 288 trials of single pulses delivered to two bipolar contact pairs at varied intensities (mA). Each trial is a 4-s epoch sampled at 500 Hz, concatenated into one run. It is a BIDS conversion of a subset of the CC BY 4.0 data released on figshare with Lepeu et al. (2024) on the critical dynamics of hippocampal seizures. Signal units are not stated in the release. Condition labels (BL/Fuma/Benzo) are inferred from the authors' notebook, and 7 trials are unlabelled.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar SEEG pairs at varied intensities (mA). Each trial is a 4-s epoch from 1 s before to 3 s after the pulse, sampled at 500 Hz, across 60 bipolar channels. Epochs were concatenated in trial order with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition (BL/Fuma/Benzo, inferred), block, sleep flag and clock hour.",
+  "keywords": [
+    {
+      "term": "SEEG"
+    },
+    {
+      "term": "single-pulse electrical stimulation"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
+    },
+    {
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+    },
+    {
+      "term": "intracranial EEG"
+    }
+  ],
+  "source_hash": "ccfb8d1f1548c3f463f2b6dd43eaee0175350ebc7991c5c01b7ef6861a08ef49"
+}
