@@ -28,7 +28,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Single-pulse stimulation SEEG epochs, patient EL003 (Lepeu et al. 2024, figshare 25305238)",
+  "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",

@@ -1,5 +1,5 @@
 {
-  "Name": "Single-pulse stimulation SEEG epochs, patient EL003 (Lepeu et al. 2024, figshare 25305238)",
+  "Name": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,5 +26,9 @@
       "Description": "Packaging of the close-out lane 2 BIDS conversion (Nov 2026) as a private NEMAR copy (README/licence text only; data files unchanged)."
     }
   ],
-  "Acknowledgements": "Private NEMAR copy of figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9. Not to be published."
+  "Acknowledgements": "Private NEMAR copy of figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9. Not to be published.",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et al. 2024, Nature Communications, doi:10.1038/s41467-024-50504-9)."
+  ]
 }
