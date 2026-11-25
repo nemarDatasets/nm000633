@@ -1,57 +1,19 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
+  "description": "Stereo-EEG recordings from one epilepsy patient (EL003) during single-pulse electrical stimulation. The dataset contains 288 epochs of 4 s each (1 s before to 3 s after the pulse, 500 Hz) across 60 bipolar channels, with stimulation on two bipolar pairs at varied intensities. It is a BIDS conversion of a subset of the human data released with a study of the critical dynamics of hippocampal seizures.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar pairs at varied intensities. Epochs were recorded at 500 Hz from 60 bipolar SEEG channels and concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gregory Lepeu": {
       "orcid": "0009-0007-7241-6178"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.25305238.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41467-024-50504-9",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000633",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000633",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "132 MB (3 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Single-pulse electrical stimulation recordings from one epilepsy patient (EL003) with 60 bipolar stereo-EEG (SEEG) channels. The dataset contains 288 trials of single pulses delivered to two bipolar contact pairs at varied intensities (mA). Each trial is a 4-s epoch sampled at 500 Hz, concatenated into one run. It is a BIDS conversion of a subset of the CC BY 4.0 data released on figshare with Lepeu et al. (2024) on the critical dynamics of hippocampal seizures. Signal units are not stated in the release. Condition labels (BL/Fuma/Benzo) are inferred from the authors' notebook, and 7 trials are unlabelled.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar SEEG pairs at varied intensities (mA). Each trial is a 4-s epoch from 1 s before to 3 s after the pulse, sampled at 500 Hz, across 60 bipolar channels. Epochs were concatenated in trial order with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition (BL/Fuma/Benzo, inferred), block, sleep flag and clock hour.",
   "keywords": [
     {
-      "term": "SEEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "single-pulse electrical stimulation"
@@ -75,5 +37,44 @@
       "term": "intracranial EEG"
     }
   ],
-  "source_hash": "ccfb8d1f1548c3f463f2b6dd43eaee0175350ebc7991c5c01b7ef6861a08ef49"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.25305238.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-024-50504-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000633",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000633",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "132 MB (3 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "13e7083dd9146de7b30961e7cc8d37892a78e6ec7000cc15d5896239bd7b1507"
 }
