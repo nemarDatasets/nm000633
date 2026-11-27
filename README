@@ -16,13 +16,12 @@ events.tsv holds per trial the stimulated pair, intensity (mA), condition code, 
 EL003_con_trial.csv; 7 trials have no row there (marked unlabelled). Condition codes 1/2/3 are mapped to BL/Fuma/Benzo
 from the notebook's label list (inferred). The trial table's recording-date column and the line-length features are not
 copied. Electrode coordinates and atlas labels come from EL003_labels.xlsx (space not stated).
-## Private NEMAR copy
-Private NEMAR copy of figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9: https://doi.org/10.6084/m9.figshare.25305238.v1. Do not publish.
+## Source and provenance
+NEMAR BIDS release of figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9: https://doi.org/10.6084/m9.figshare.25305238.v1.
 Licence / terms: CC BY 4.0 (figshare item licence).
 Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
 
 ## Who may use the data
-Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://doi.org/10.6084/m9.figshare.25305238.v1).
 
 ## Ethics
