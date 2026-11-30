@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "description": "Stereo-EEG recordings from one epilepsy patient (EL003) during single-pulse electrical stimulation. The dataset contains 288 epochs of 4 s each (1 s before to 3 s after the pulse, 500 Hz) across 60 bipolar channels, with stimulation on two bipolar pairs at varied intensities. It is a BIDS conversion of a subset of the human data released with a study of the critical dynamics of hippocampal seizures.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar pairs at varied intensities. Epochs were recorded at 500 Hz from 60 bipolar SEEG channels and concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
+  "description": "Stereo-EEG recordings from one epilepsy patient (EL003) undergoing single-pulse electrical stimulation, converted to BIDS from a public figshare release accompanying a study of hippocampal seizure dynamics. The dataset has 60 bipolar SEEG channels and 288 trials of single electrical pulses delivered to two bipolar pairs at varied intensities. Each trial is a 4-s epoch sampled at 500 Hz, and the epochs are concatenated into a single run with trial-level metadata in events.tsv.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar electrode pairs at varied intensities. Each trial was stored as a 4-s epoch, from 1 s before to 3 s after the pulse, at 500 Hz across 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Trial metadata (stimulated pair, intensity, condition, block, sleep flag, clock hour) come from the source trial table.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,6 +14,9 @@
   "keywords": [
     {
       "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
     },
     {
       "term": "single-pulse electrical stimulation"
@@ -32,9 +35,6 @@
       "term": "Seizures",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
-    },
-    {
-      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "13e7083dd9146de7b30961e7cc8d37892a78e6ec7000cc15d5896239bd7b1507"
+  "source_hash": "7edc7114c6436bae8b45329c8c23e35ade6442d2f091749be2d48bbfca88ab9f"
 }
