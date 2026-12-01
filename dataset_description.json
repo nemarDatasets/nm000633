@@ -27,7 +27,7 @@
     }
   ],
   "Acknowledgements": "Data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9, from figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, file Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), released under CC BY 4.0.",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et al. 2024, Nature Communications, doi:10.1038/s41467-024-50504-9)."
   ]

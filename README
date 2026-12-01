@@ -16,6 +16,11 @@ events.tsv holds per trial the stimulated pair, intensity (mA), condition code, 
 EL003_con_trial.csv; 7 trials have no row there (marked unlabelled). Condition codes 1/2/3 are mapped to BL/Fuma/Benzo
 from the notebook's label list (inferred). The trial table's recording-date column and the line-length features are not
 copied. Electrode coordinates and atlas labels come from EL003_labels.xlsx (space not stated).
+
+## Citation and contact
+
+Gregory Lepeu. "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient". https://doi.org/10.6084/m9.figshare.25305238.v1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and provenance
 NEMAR BIDS release of figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9: https://doi.org/10.6084/m9.figshare.25305238.v1.
 Licence / terms: CC BY 4.0 (figshare item licence).
@@ -31,3 +36,12 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 ## Ethics
 
 Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et al. 2024, Nature Communications, doi:10.1038/s41467-024-50504-9).
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et al. 2024, Nature Communications, doi:10.1038/s41467-024-50504-9)..
+
+## At a glance
+
+- 1 participant(s); task(s): singlepulse (conversion is signal-identical; details in Conversion below).
