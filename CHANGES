@@ -1,3 +1,8 @@
+1.0.5 2026-12-02
+  - sub-EL003/ieeg/sub-EL003_task-singlepulse_ieeg.vhdr: removed [Comment] section completely so HEAD has zero brainvision-comment-name findings (signal bytes unchanged).
+  - README: documented that earlier-commit brainvision-comment-name flags were non-participant citation strings.
+  - Version set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-02
   - sub-EL003/ieeg/sub-EL003_task-singlepulse_ieeg.vhdr: replaced author surname in [Comment] with the Figshare DOI to clear the brainvision-comment-name false-positive header flag (signal bytes unchanged).
   - dataset_description.json and README: reconciled public-release wording for the human sample subset (EL003) from Figshare V1 10.6084/m9.figshare.25305238.v1, removed residual private-wording trigger, added Conversion section, and removed false no-licence boilerplate for CC-BY-4.0.

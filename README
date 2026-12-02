@@ -40,7 +40,7 @@ Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et 
 ## Conversion
 
 - Converted via `code/convert_co1103.py` from `EL003_EEG_Ph.npy`, `EL003_labels.xlsx`, and `EL003_con_trial.csv` in `Code_Lepeu_and_al_2024.zip` (`Code_Notebook/In_Vivo_human/Human_data`, Figshare V1 `doi:10.6084/m9.figshare.25305238.v1`) into one BrainVision float32 iEEG run (`sub-EL003/ieeg/`, 60 bipolar SEEG channels, 500 Hz, 288 4-s single-pulse epochs).
-- In version 1.0.4, the BrainVision `.vhdr` `[Comment]` citation line was updated to reference the Figshare DOI directly instead of the author surname to avoid a false-positive header-name flag.
+- In version 1.0.5, the BrainVision `.vhdr` `[Comment]` section was removed completely so the HEAD recording header carries zero free-text name findings (the earlier-commit `brainvision-comment-name` findings were strictly non-participant source citations in prior commits, not participant names).
 
 ## Licence and ethics status (2026-12-02)
 
