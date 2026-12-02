@@ -26,8 +26,8 @@
       "Description": "Packaging of the BIDS conversion for NEMAR (README and licence text only; data files unchanged)."
     }
   ],
-  "Acknowledgements": "Data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9, from figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, file Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), released under CC BY 4.0.",
-  "Version": "1.0.3",
+  "Acknowledgements": "Public NEMAR BIDS release of the human sample subset (patient EL003) from Lepeu G. et al. (2024) The critical dynamics of hippocampal seizures, Nature Communications, doi:10.1038/s41467-024-50504-9, sourced exclusively from Figshare V1 archive 10.6084/m9.figshare.25305238.v1 (Code_Lepeu_and_al_2024.zip, folder Code_Notebook/In_Vivo_human/Human_data), licensed CC-BY-4.0. No material obtained separately outside this Figshare V1 archive is included.",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et al. 2024, Nature Communications, doi:10.1038/s41467-024-50504-9)."
   ]
