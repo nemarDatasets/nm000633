@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "description": "Stereo-EEG recordings of single-pulse electrical stimulation from one epilepsy patient (EL003), comprising 288 four-second epochs across 60 bipolar SEEG channels sampled at 500 Hz. Stimulation was delivered on two bipolar pairs at varied intensities, with trial metadata including condition, block, and sleep flag. The data are a BIDS conversion of the human subset of the Lepeu et al. (2024) study on the critical dynamics of hippocampal seizures.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial was stored as a 4-s epoch (1 s before to 3 s after the pulse) at 500 Hz across 60 bipolar SEEG channels. The 288 epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch.",
+  "description": "Stereo-EEG recordings from one epilepsy patient (EL003) during single-pulse electrical stimulation. The set comprises 288 four-second epochs from 60 bipolar SEEG channels sampled at 500 Hz, with stimulation on two bipolar pairs at varied intensities. It is a BIDS conversion of the human data subset from a study of the critical dynamics of hippocampal seizures.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial is a 4-s epoch (1 s before to 3 s after the pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,7 +65,7 @@
     "ieeg"
   ],
   "sizes": [
-    "132 MB (3 files)"
+    "132 MB (4 files)"
   ],
   "formats": [
     ".eeg",
@@ -76,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "619079e6524c065f9131f941dd270ec9adec8570b99450d6ad3ed2c3758109a6"
+  "source_hash": "77806e2573cb3ed8ae8fbdc26c9ed30a6cf66e92187b40db33ae8762ddfb3d82"
 }
