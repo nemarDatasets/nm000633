@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "description": "Stereo-EEG recordings from one epilepsy patient (EL003) during single-pulse electrical stimulation. The set comprises 288 four-second epochs from 60 bipolar SEEG channels sampled at 500 Hz, with stimulation on two bipolar pairs at varied intensities. It is a BIDS conversion of the human data subset from a study of the critical dynamics of hippocampal seizures.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial is a 4-s epoch (1 s before to 3 s after the pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
+  "description": "Stereo-EEG recordings from one epilepsy patient (EL003) during single-pulse electrical stimulation, comprising 288 four-second epochs across 60 bipolar SEEG channels sampled at 500 Hz. Stimulation was delivered on two bipolar pairs at varied intensities, with trial metadata covering stimulated pair, intensity, condition, block and sleep state. The data are a BIDS conversion of the human subset released with a study of the critical dynamics of hippocampal seizures.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial is a 4-s epoch (1 s before to 3 s after the pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "77806e2573cb3ed8ae8fbdc26c9ed30a6cf66e92187b40db33ae8762ddfb3d82"
+  "source_hash": "b27427f4fdb9fad98edc624a4c9ba11c84f7450908ac6a59b840590d98988859"
 }
