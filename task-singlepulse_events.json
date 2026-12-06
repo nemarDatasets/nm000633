@@ -1,17 +1,21 @@
 {
   "onset": {
     "Description": "epoch start in the concatenated run",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "epoch length (4 s)",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "trial_type": {
-    "Description": "single pulse + condition label (condition code 1/2/3 mapped to BL/Fuma/Benzo following the notebook's cond_labels list ['BM','BL','Fuma','Benzo'] indexed by code; inferred, not stated in a data dictionary)"
+    "Description": "single pulse + condition label (condition code 1/2/3 mapped to BL/Fuma/Benzo following the notebook's cond_labels list ['BM','BL','Fuma','Benzo'] indexed by code; inferred, not stated in a data dictionary)",
+    "LongName": "Event category"
   },
   "sample": {
-    "Description": "0-based sample of the epoch start"
+    "Description": "0-based sample of the epoch start",
+    "LongName": "Event sample"
   },
   "pulse_time_in_epoch": {
     "Description": "time of the stimulation pulse from the epoch start (epochs span -1..3 s around the pulse, notebook)",
