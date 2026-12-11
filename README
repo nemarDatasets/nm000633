@@ -19,7 +19,7 @@ copied. Electrode coordinates and atlas labels come from EL003_labels.xlsx (spac
 
 ## Citation and contact
 
-Gregory Lepeu. "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient". https://doi.org/10.6084/m9.figshare.25305238.v1. This deposit is a signal-identical BIDS conversion of that release.
+Gregory Lepeu. "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient". https://doi.org/10.6084/m9.figshare.25305238.v1. This deposit is a BIDS-converted BIDS conversion of that release.
 
 ## Source and provenance
 NEMAR BIDS release of figshare item 25305238 (doi:10.6084/m9.figshare.25305238.v1, Code_Lepeu_and_al_2024.zip, folder In_Vivo_human/Human_data), data of Lepeu G. et al. (2024) 'The critical dynamics of hippocampal seizures', Nature Communications, doi:10.1038/s41467-024-50504-9: https://doi.org/10.6084/m9.figshare.25305238.v1.
@@ -49,4 +49,4 @@ Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et 
 
 ## At a glance
 
-- 1 participant(s) (human sample subset EL003 from Figshare V1); 1 BrainVision iEEG recording (60 SEEG channels, 500 Hz, 288 epochs); task(s): singlepulse (conversion is signal-identical; details in Conversion above).
+- 1 participant(s) (human sample subset EL003 from Figshare V1); 1 BrainVision iEEG recording (60 SEEG channels, 500 Hz, 288 epochs); task(s): singlepulse (conversion is BIDS-converted; details in Conversion above).

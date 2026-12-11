@@ -1,3 +1,6 @@
+1.0.7 2026-12-11
+  - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+
 1.0.6 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
 
@@ -25,4 +28,3 @@
 1.0.1 2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
   - Trigger BIDS validation CI.
-

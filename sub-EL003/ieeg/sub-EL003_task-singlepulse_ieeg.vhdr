@@ -1,1 +1,80 @@
-/annex/objects/SHA256E-s2132--658e3d616646c77dd444a207422f4df85f17464799ca020b7ca4a2b7d51244c9.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; written by closeout1103 convert_co1103.py
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-EL003_task-singlepulse_ieeg.eeg
+MarkerFile=sub-EL003_task-singlepulse_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=60
+SamplingInterval=2000.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Ch<n>=<Name>,<Reference>,<Resolution>,<Unit>
+Ch1=Amy01-Amy02,,1,n/a
+Ch2=Amy02-Amy03,,1,n/a
+Ch3=Amy03-Amy04,,1,n/a
+Ch4=Amy04-Amy05,,1,n/a
+Ch5=Amy05-Amy06,,1,n/a
+Ch6=Amy06-Amy07,,1,n/a
+Ch7=Amy07-Amy08,,1,n/a
+Ch8=Amy01-Amy04,,1,n/a
+Ch9=HippA01-HippA02,,1,n/a
+Ch10=HippA02-HippA03,,1,n/a
+Ch11=HippA03-HippA04,,1,n/a
+Ch12=HippA04-HippA05,,1,n/a
+Ch13=HippA05-HippA06,,1,n/a
+Ch14=HippA06-HippA07,,1,n/a
+Ch15=HippA07-HippA08,,1,n/a
+Ch16=HippA01-HippA04,,1,n/a
+Ch17=LesA01-LesA02,,1,n/a
+Ch18=LesA02-LesA03,,1,n/a
+Ch19=LesA03-LesA04,,1,n/a
+Ch20=LesA04-LesA05,,1,n/a
+Ch21=LesA05-LesA06,,1,n/a
+Ch22=LesA06-LesA07,,1,n/a
+Ch23=LesA07-LesA08,,1,n/a
+Ch24=LesI01-LesI02,,1,n/a
+Ch25=LesI02-LesI03,,1,n/a
+Ch26=LesI03-LesI04,,1,n/a
+Ch27=LesI04-LesI05,,1,n/a
+Ch28=LesI05-LesI06,,1,n/a
+Ch29=LesI06-LesI07,,1,n/a
+Ch30=LesI07-LesI08,,1,n/a
+Ch31=LesP01-LesP02,,1,n/a
+Ch32=LesP02-LesP03,,1,n/a
+Ch33=LesP03-LesP04,,1,n/a
+Ch34=LesP04-LesP05,,1,n/a
+Ch35=LesP05-LesP06,,1,n/a
+Ch36=LesP06-LesP07,,1,n/a
+Ch37=LesP07-LesP08,,1,n/a
+Ch38=LesP05-LesP08,,1,n/a
+Ch39=LesS01-LesS02,,1,n/a
+Ch40=LesS02-LesS03,,1,n/a
+Ch41=LesS03-LesS04,,1,n/a
+Ch42=LesS04-LesS05,,1,n/a
+Ch43=LesS05-LesS06,,1,n/a
+Ch44=LesS06-LesS07,,1,n/a
+Ch45=LesS07-LesS08,,1,n/a
+Ch46=HippM01-HippM02,,1,n/a
+Ch47=HippM02-HippM03,,1,n/a
+Ch48=HippM03-HippM04,,1,n/a
+Ch49=HippM04-HippM05,,1,n/a
+Ch50=HippM05-HippM06,,1,n/a
+Ch51=HippM06-HippM07,,1,n/a
+Ch52=HippM07-HippM08,,1,n/a
+Ch53=T1Ant01-T1Ant02,,1,n/a
+Ch54=T1Ant02-T1Ant03,,1,n/a
+Ch55=T1Ant03-T1Ant04,,1,n/a
+Ch56=T1Ant04-T1Ant05,,1,n/a
+Ch57=T1Ant05-T1Ant06,,1,n/a
+Ch58=T1Ant06-T1Ant07,,1,n/a
+Ch59=T1Ant07-T1Ant08,,1,n/a
+Ch60=T1Ant04-T1Ant07,,1,n/a
+
+[Comment]
+Source EL003_EEG_Ph.npy (doi:10.6084/m9.figshare.25305238.v1): 288 discontinuous 4-s epochs (-1..3 s around a single pulse)
