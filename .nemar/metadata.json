@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "description": "Stereo-EEG recordings from one epilepsy patient (EL003) undergoing single-pulse electrical stimulation. The dataset contains 288 four-second epochs from 60 bipolar SEEG channels sampled at 500 Hz. Pulses were delivered at varied intensities on two bipolar pairs. It is the human subset of a study on the critical dynamics of hippocampal seizures, converted to BIDS.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial is a 4-s epoch (1 s before to 3 s after the pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs are concatenated in trial order into one BrainVision run with a marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
+  "description": "This dataset contains stereo-EEG recordings from a single epilepsy patient (EL003) undergoing single-pulse electrical stimulation. It includes 60 bipolar SEEG channels and 288 four-second epochs sampled at 500 Hz, with stimulation delivered on two bipolar pairs at varied intensities across conditions. The data are a BIDS conversion of the human subset from a study of the critical dynamics of hippocampal seizures.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar pairs at varied intensities. Each trial is a 4-s epoch (1 s before to 3 s after the pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,17 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "electrical stimulation"
-    },
-    {
-      "term": "single-pulse stimulation"
-    },
-    {
-      "term": "hippocampus"
+      "term": "single-pulse electrical stimulation"
     },
     {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
       "term": "Seizures",
@@ -79,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "84a7fe27472a05f188504b3df31310a36ae41d1bc5e7728d570d946ba7223849"
+  "source_hash": "387f3051ce6f6906a94557d2182a6a2a9e9fc701bc77a2fd866ff4e5fd65bd35"
 }
