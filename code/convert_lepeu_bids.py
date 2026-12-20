@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Close-out lane 2 (Nov 2026): voltage time series held in two open_derived Atlas sources -> private BIDS-iEEG drafts.
-Run INSIDE a Voyager Job. NO upload. Source files are only read; output goes to work/bids-conversion/convert/<ID>/.
+Run INSIDE a batch processing. NO upload. Source files are only read; output goes to work/bids-conversion/convert/<ID>/.
 
 colepeu  = s500-literature-101, figshare 25305238 (CC BY 4.0), Lepeu et al. 2024 Nat Commun doi:10.1038/s41467-024-50504-9.
            Human_data/EL003_EEG_Ph.npy float64 [60 bipolar SEEG channels x 288 trials x 2000 samples], Fs = 500 Hz and
