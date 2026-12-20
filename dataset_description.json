@@ -13,21 +13,19 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.25305238.v1"
+      "DOI": "10.6084/m9.figshare.25305238.v1",
+      "Version": "1",
+      "URL": "https://doi.org/10.6084/m9.figshare.25305238.v1"
     }
   ],
   "GeneratedBy": [
     {
-      "Name": "convert_co1103.py",
-      "Description": "Conversion of EL003_EEG_Ph.npy (with EL003_labels.xlsx and EL003_con_trial.csv) to one epoched BrainVision run (code/convert_co1103.py)."
-    },
-    {
-      "Name": "co1103_stage.py",
-      "Description": "Packaging of the BIDS conversion for NEMAR (README and licence text only; data files unchanged)."
+      "Name": "convert_lepeu_bids.py",
+      "Description": "Conversion of EL003_EEG_Ph.npy (with EL003_labels.xlsx and EL003_con_trial.csv) to one epoched BrainVision run (code/convert_lepeu_bids.py)."
     }
   ],
   "Acknowledgements": "Public NEMAR BIDS release of the human sample subset (patient EL003) from Lepeu G. et al. (2024) The critical dynamics of hippocampal seizures, Nature Communications, doi:10.1038/s41467-024-50504-9, sourced exclusively from Figshare V1 archive 10.6084/m9.figshare.25305238.v1 (Code_Lepeu_and_al_2024.zip, folder Code_Notebook/In_Vivo_human/Human_data), licensed CC-BY-4.0. No material obtained separately outside this Figshare V1 archive is included.",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "EthicsApprovals": [
     "Ethics Committee of the Canton Bern (ID 2018-01387); informed consent (Lepeu et al. 2024, Nature Communications, doi:10.1038/s41467-024-50504-9)."
   ]

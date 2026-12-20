@@ -1,5 +1,5 @@
 import numpy as np, pandas as pd, os, json, zipfile
-O='/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001/work/open500'
+O='<PATH_TO_DATA>'
 H=O+'/src-literature-101/_x/Code_Lepeu_and_al_2024.zip.d/Code_Notebook/In_Vivo_human/Human_data'
 x=pd.ExcelFile(H+'/EL003_labels.xlsx'); print('SHEETS',x.sheet_names)
 for s in x.sheet_names:

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Close-out lane 2 (Nov 2026): voltage time series held in two open_derived Atlas sources -> private BIDS-iEEG drafts.
-Run INSIDE a Voyager Job. NO upload. Source files are only read; output goes to work/closeout1103/convert/<ID>/.
+Run INSIDE a Voyager Job. NO upload. Source files are only read; output goes to work/bids-conversion/convert/<ID>/.
 
 colepeu  = s500-literature-101, figshare 25305238 (CC BY 4.0), Lepeu et al. 2024 Nat Commun doi:10.1038/s41467-024-50504-9.
            Human_data/EL003_EEG_Ph.npy float64 [60 bipolar SEEG channels x 288 trials x 2000 samples], Fs = 500 Hz and
@@ -11,15 +11,15 @@ cosilva  = s500-literature-180, zenodo 18651142 (cc-by-4.0), 'Data for Laminar o
            human interictal epileptiform discharges' (Nat Neurosci 2026, doi:10.1038/s41593-026-02258-4).
            source_data/FIG1/sample_ieds_lfp_vars.npz lfp float64 [598245 x 384] at fs_lfp = 512 Hz (one continuous 19.5-min
            Neuropixels LFP excerpt; chan_depth in um). Other figure files (spikes, IED-locked epochs, short examples) not copied.
-Usage: convert_co1103.py <ID>"""
+Usage: convert_lepeu_bids.py <ID>"""
 import io, json, os, shutil, sys, zipfile
 import numpy as np
-sys.path.insert(0, "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001/work/find9/lit/_code")
+sys.path.insert(0, "<PATH_TO_DATA>")
 from bv import wtsv, wjson, write_brainvision, signal_test, is_voltage_like, load_numpy_pickle
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
-O = f"{R}/work/open500"
-L = f"{R}/work/closeout1103/convert"
+R = "<PATH_TO_DATA>"
+O = os.environ.get("OPEN_ROOT", "<PATH_TO_DATA>")
+L = os.environ.get("OUT_ROOT", "<PATH_TO_OUTPUT>")
 ID = sys.argv[1]
 D = f"{L}/{ID}/draft"; OUT = f"{D}/bids_draft"
 
@@ -31,7 +31,7 @@ def fresh():
         shutil.move(OUT, OUT + ".old-" + str(os.getpid()))
     os.makedirs(OUT, mode=0o700)
     os.makedirs(f"{OUT}/code", exist_ok=True)
-    shutil.copyfile(os.path.abspath(__file__), f"{OUT}/code/convert_co1103.py")
+    shutil.copyfile(os.path.abspath(__file__), f"{OUT}/code/convert_lepeu_bids.py")
     open(f"{OUT}/.bidsignore", "w").write("code/\n")
 
 
@@ -69,7 +69,7 @@ def lepeu():
     data = np.concatenate([np.asarray(a[:, t, :], dtype=np.float64) for t in range(ntr)], axis=1)
     back = write_brainvision(d, ent + "_ieeg", data, FS, names, ns, ntr, unit="n/a",
                              comment="Lepeu et al. 2024 EL003_EEG_Ph.npy: 288 discontinuous 4-s epochs (-1..3 s around a single pulse)",
-                             tool="closeout1103 convert_co1103.py")
+                             tool="bids-conversion convert_lepeu_bids.py")
     rt = rt_check(back, data); del back
     fix_interval(f"{d}/{ent}_ieeg.vhdr", FS)
     cond = {1: "BL", 2: "Fuma", 3: "Benzo"}
@@ -127,14 +127,14 @@ def lepeu():
            "n_subjects": 1, "n_recordings": 1, "file_hours": data.shape[1] / FS / 3600}
     fh = rep["file_hours"]
     wjson(f"{OUT}/dataset_description.json", {
-        "Name": "Single-pulse stimulation SEEG epochs, patient EL003 (Lepeu et al. 2024, figshare 25305238)",
+        "Name": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
         "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-4.0",
         "Authors": ["Gregory Lepeu"],
         "HowToAcknowledge": "Cite Lepeu G. et al. (2024) The critical dynamics of hippocampal seizures, Nature Communications, doi:10.1038/s41467-024-50504-9, and figshare doi:10.6084/m9.figshare.25305238.v1.",
         "ReferencesAndLinks": ["https://doi.org/10.6084/m9.figshare.25305238.v1", "https://doi.org/10.1038/s41467-024-50504-9"],
         "SourceDatasets": [{"DOI": "10.6084/m9.figshare.25305238.v1"}],
-        "GeneratedBy": [{"Name": "convert_co1103.py", "Description": "close-out lane 2: EL003_EEG_Ph.npy -> one epoched BrainVision run"}]})
-    open(f"{OUT}/README", "w").write(f"""# Single-pulse stimulation SEEG epochs, patient EL003 (Lepeu et al. 2024, Nature Communications)
+        "GeneratedBy": [{"Name": "convert_lepeu_bids.py", "Description": "EL003_EEG_Ph.npy -> one epoched BrainVision run"}]})
+    open(f"{OUT}/README", "w").write(f"""# Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient
 
 Source: figshare 25305238 (doi:10.6084/m9.figshare.25305238.v1, CC BY 4.0), file Code_Lepeu_and_al_2024.zip, folder
 Code_Notebook/In_Vivo_human/Human_data: EL003_EEG_Ph.npy (time series), EL003_labels.xlsx (channel table),
@@ -157,102 +157,3 @@ copied. Electrode coordinates and atlas labels come from EL003_labels.xlsx (spac
     return rep
 
 
-def npz_member(path, key):
-    """read one npz member; object arrays are unpickled with the numpy-only unpickler (no code execution)"""
-    with zipfile.ZipFile(path) as zf:
-        raw = zf.read(key + ".npy")
-    f = io.BytesIO(raw)
-    ver = np.lib.format.read_magic(f)
-    shape, fo, dt = (np.lib.format.read_array_header_1_0 if ver == (1, 0) else np.lib.format.read_array_header_2_0)(f)
-    if dt.hasobject:
-        import tempfile
-        tmp = tempfile.NamedTemporaryFile(delete=False); tmp.write(raw[f.tell():]); tmp.close()
-        return load_numpy_pickle(tmp.name)
-    return np.load(io.BytesIO(raw))
-
-
-def silva():
-    S = f"{O}/src-literature-180/_x/source_data.zip.d/source_data"
-    z = np.load(f"{S}/FIG1/sample_ieds_lfp_vars.npz", allow_pickle=False)
-    lfp = z["lfp"]; depth = z["chan_depth"]; FS = float(z["fs_lfp"])
-    assert lfp.shape == (598245, 384) and FS == 512.0, (lfp.shape, FS)
-    # which participant? compare with the per-recording FIG1 files (numpy-only unpickling)
-    who = {}
-    for f in ("NP35_B2_0_vars", "NP66_B2_1_vars"):
-        try:
-            with zipfile.ZipFile(f"{S}/FIG1/{f}.npz") as zf:
-                keys = [n[:-4] for n in zf.namelist()]
-            info = {}
-            for k in keys:
-                try:
-                    v = npz_member(f"{S}/FIG1/{f}.npz", k)
-                    info[k] = list(np.shape(v)) if hasattr(v, "shape") else type(v).__name__
-                    if k in ("chan_depth", "depth", "depth_sort") and np.shape(v) == depth.shape:
-                        info["depth_equal"] = bool(np.array_equal(np.sort(np.asarray(v)), np.sort(depth)))
-                except Exception as e:
-                    info[k] = "ERR " + repr(e)[:120]
-            who[f] = info
-        except Exception as e:
-            who[f] = {"ERR": repr(e)[:200]}
-    print("WHO", json.dumps(who, default=str)[:3000], flush=True)
-    fresh()
-    sub = "sub-01"; d = f"{OUT}/{sub}/ieeg"; os.makedirs(d)
-    task = "rest"; ent = f"{sub}_task-{task}"
-    data = np.ascontiguousarray(np.asarray(lfp, dtype=np.float64).T)  # ch x t
-    names = [f"C{i:03d}" for i in range(data.shape[0])]
-    back = write_brainvision(d, ent + "_ieeg", data, FS, names, data.shape[1], 1, unit="n/a",
-                             comment="Silva et al. 2026 zenodo 18651142 source_data/FIG1/sample_ieds_lfp_vars.npz lfp (one continuous excerpt)",
-                             tool="closeout1103 convert_co1103.py")
-    rt = rt_check(back, data); del back
-    fix_interval(f"{d}/{ent}_ieeg.vhdr", FS)
-    wtsv(f"{d}/{ent}_channels.tsv", ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "description"],
-         [[n, "SEEG", "n/a", "n/a", "n/a", FS, "n/a", "neuropixels", "good", f"Neuropixels contact; source column {i}; chan_depth {int(depth[i])} um"] for i, n in enumerate(names)])
-    wtsv(f"{d}/{sub}_electrodes.tsv", ["name", "x", "y", "z", "size", "depth_um"], [[n, "n/a", "n/a", "n/a", "n/a", int(depth[i])] for i, n in enumerate(names)])
-    wjson(f"{d}/{sub}_electrodes.json", {"depth_um": {"Description": "source chan_depth: contact depth along the probe", "Units": "um"}})
-    wjson(f"{d}/{sub}_coordsystem.json", {"iEEGCoordinateSystem": "Other", "iEEGCoordinateUnits": "n/a",
-          "iEEGCoordinateSystemDescription": "No coordinates are released; depth_um in electrodes.tsv is the source chan_depth (um along the probe)."})
-    wjson(f"{d}/{ent}_ieeg.json", {
-        "TaskName": task, "TaskDescription": "Intraoperative Neuropixels recording in human cortex with interictal epileptiform discharges (task not stated for this excerpt).",
-        "SamplingFrequency": FS, "PowerLineFrequency": 60, "SoftwareFilters": "n/a", "RecordingType": "continuous",
-        "RecordingDuration": data.shape[1] / FS, "SEEGChannelCount": data.shape[0], "ECOGChannelCount": 0, "EEGChannelCount": 0, "EOGChannelCount": 0,
-        "ECGChannelCount": 0, "EMGChannelCount": 0, "MiscChannelCount": 0, "TriggerChannelCount": 0, "iEEGReference": "n/a", "iEEGGround": "n/a",
-        "iEEGPlacementScheme": "one Neuropixels probe (384 recorded contacts) inserted into cortex", "ElectrodeManufacturer": "IMEC", "ElectricalStimulation": False})
-    wtsv(f"{OUT}/participants.tsv", ["participant_id", "species"], [[sub, "homo sapiens"]])
-    wjson(f"{OUT}/participants.json", {"species": {"Description": "species"}})
-    st = signal_test(data[:, :100000], FS)
-    rep = {"runs": [dict(sub=sub, n_channels=data.shape[0], file_s=data.shape[1] / FS, roundtrip_max_abs_err_vs_float32=rt, stats=st,
-                         voltage_like=bool(is_voltage_like(st)), participant_check=who)],
-           "n_subjects": 1, "n_recordings": 1, "file_hours": data.shape[1] / FS / 3600}
-    fh = rep["file_hours"]
-    wjson(f"{OUT}/dataset_description.json", {
-        "Name": "Laminar Neuropixels LFP excerpt with interictal discharges (Silva et al. 2026, zenodo 18651142)",
-        "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-4.0",
-        "Authors": ["Alexander Silva", "Jonathan Kleen"],
-        "HowToAcknowledge": "Cite the paper 'Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges' (Nature Neuroscience 2026, doi:10.1038/s41593-026-02258-4) and zenodo doi:10.5281/zenodo.18651142.",
-        "ReferencesAndLinks": ["https://doi.org/10.5281/zenodo.18651142", "https://doi.org/10.1038/s41593-026-02258-4"],
-        "SourceDatasets": [{"DOI": "10.5281/zenodo.18651142"}],
-        "GeneratedBy": [{"Name": "convert_co1103.py", "Description": "close-out lane 2: FIG1 lfp array -> one continuous BrainVision run"}]})
-    open(f"{OUT}/README", "w").write(f"""# Laminar Neuropixels LFP excerpt with interictal discharges (Silva et al. 2026, Nature Neuroscience)
-
-Source: zenodo record 18651142 (doi:10.5281/zenodo.18651142, cc-by-4.0) 'Data for Laminar organization of cellular
-microcircuits modulating human interictal epileptiform discharges', file source_data.zip; paper doi:10.1038/s41593-026-02258-4.
-The release is figure source data. The only long voltage time series in it is source_data/FIG1/sample_ieds_lfp_vars.npz:
-one continuous local field potential excerpt from a Neuropixels probe in human cortex, 384 contacts, 512 Hz (fs_lfp),
-{fh * 60:.1f} min, with the contact depth along the probe (chan_depth, um). It is written here as one continuous run. Values
-are signed and centred on zero (voltage); units are not stated (channels.tsv units n/a; std about 18, consistent with
-microvolts).
-
-The participant of this excerpt is not named in the file; the release's figure files name recordings NP35 and NP66
-(UCSF-style Neuropixels participant codes). The UCSF Neuropixels dataset nm000511 (Chung et al. 2022) uses the same code
-style; no NP35/NP66 recording is listed there, so the person overlap is unknown. Do not pool subject counts without checking.
-Spike data, IED-locked epochs, short example traces and other figure panels of the release are not included.
-""")
-    return rep
-
-
-rep = {"colepeu": lepeu, "cosilva": silva}[ID]()
-wjson(f"{D}/conversion_report.json", rep)
-print("SUMMARY", json.dumps({k: v for k, v in rep.items() if k != "runs"}, default=str))
-r0 = rep["runs"][0]
-print("RUN", json.dumps({k: v for k, v in r0.items() if k != "participant_check"}, default=str))
-print("CONVERT_OK" if all(r["roundtrip_max_abs_err_vs_float32"] == 0 and r["voltage_like"] for r in rep["runs"]) else "CONVERT_CHECK_FAIL")

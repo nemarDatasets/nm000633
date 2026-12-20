@@ -12,6 +12,6 @@
     "epoched"
   ],
   "dropped_work_files": [],
-  "source_draft": "work/closeout1103/convert/colepeu/draft/bids_draft",
-  "staged_by": "work/closeout1103/convert/bin/co1103_stage.py"
+  "source_draft": "work/bids-conversion/convert/colepeu/draft/bids_draft",
+  "staged_by": "code/convert_lepeu_bids.py"
 }
