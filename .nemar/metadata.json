@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "description": "Stereo-EEG recordings from a single epilepsy patient (EL003) undergoing single-pulse electrical stimulation, comprising 288 four-second epochs across 60 bipolar SEEG channels sampled at 500 Hz. Stimulation was delivered on two bipolar pairs at varied intensities and under different conditions. The data are a BIDS conversion of the human subset of the Lepeu et al. (2024) release on hippocampal seizure critical dynamics.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial is a 4-s epoch (1 s before to 3 s after the pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch.",
+  "description": "This dataset contains stereo-EEG recordings from one epilepsy patient (EL003) undergoing single-pulse electrical stimulation. It includes 288 four-second epochs across 60 bipolar SEEG channels sampled at 500 Hz, with stimulation delivered on two bipolar pairs at varied intensities. The data are a BIDS conversion of the human subset released with a study of the critical dynamics of hippocampal seizures.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial is a 4-s epoch (1 s before to 3 s after the pulse) sampled at 500 Hz. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,9 +27,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Hippocampus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
+      "term": "hippocampus"
     },
     {
       "term": "seizures"
@@ -76,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f5e63257e5d2265f02944c967f0000820077e0d60e2817eeeb250008292cbfb9"
+  "source_hash": "cb3d180845889f55c6ae8408e201965d2698d8e202d5d1515a9108e9ce76906f"
 }
