@@ -1,5 +1,5 @@
 Brain Vision Data Exchange Header File Version 1.0
-; written by closeout1103 convert_co1103.py
+; BrainVision export (sub-EL003, 500 Hz)
 
 [Common Infos]
 Codepage=UTF-8

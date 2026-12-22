@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Close-out lane 2 (Nov 2026): voltage time series held in two open_derived Atlas sources -> private BIDS-iEEG drafts.
-Run INSIDE a batch processing. NO upload. Source files are only read; output goes to work/bids-conversion/convert/<ID>/.
+"""BIDS-iEEG conversion script: voltage time series from open sources -> BIDS-iEEG datasets.
+Source files are read from OPEN_ROOT; output is written to OUT_ROOT/<ID>/.
 
-colepeu  = s500-literature-101, figshare 25305238 (CC BY 4.0), Lepeu et al. 2024 Nat Commun doi:10.1038/s41467-024-50504-9.
+lepeu    = figshare 25305238 (CC BY 4.0), Lepeu et al. 2024 Nat Commun doi:10.1038/s41467-024-50504-9.
            Human_data/EL003_EEG_Ph.npy float64 [60 bipolar SEEG channels x 288 trials x 2000 samples], Fs = 500 Hz and
            epoch -1..3 s around a single electrical pulse (notebook Human_single_stim_LL_exc.ipynb). Trial table
            EL003_con_trial.csv (Stim, Int, Condition, Block, Sleep, Hour, Date, d per channel x trial). The Date column (a real
            recording date) and the per-channel line-length features are NOT copied.
-cosilva  = s500-literature-180, zenodo 18651142 (cc-by-4.0), 'Data for Laminar organization of cellular microcircuits modulating
+silva    = zenodo 18651142 (cc-by-4.0), 'Data for Laminar organization of cellular microcircuits modulating
            human interictal epileptiform discharges' (Nat Neurosci 2026, doi:10.1038/s41593-026-02258-4).
            source_data/FIG1/sample_ieds_lfp_vars.npz lfp float64 [598245 x 384] at fs_lfp = 512 Hz (one continuous 19.5-min
            Neuropixels LFP excerpt; chan_depth in um). Other figure files (spikes, IED-locked epochs, short examples) not copied.
@@ -21,7 +21,7 @@ R = "<PATH_TO_DATA>"
 O = os.environ.get("OPEN_ROOT", "<PATH_TO_DATA>")
 L = os.environ.get("OUT_ROOT", "<PATH_TO_OUTPUT>")
 ID = sys.argv[1]
-D = f"{L}/{ID}/draft"; OUT = f"{D}/bids_draft"
+D = f"{L}/{ID}"; OUT = f"{D}/bids"
 
 
 def fresh():

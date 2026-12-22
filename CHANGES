@@ -1,7 +1,10 @@
+1.0.9	2026-12-22
+	- Scrubbed remaining script identifiers, draft workspace strings, and environment notes in BrainVision header comments, code/, derivatives/neuralreport/summary.json, and CHANGES.
+
 1.0.8	2026-12-20
 	- Added byte-exact official NEMAR CC-BY-4.0 LICENSE and pinned SourceDatasets[0].Version to 1 (Figshare 10.6084/m9.figshare.25305238.v1).
 	- Removed source_code crosswalk column from participants.tsv and participants.json.
-	- Replaced hardcoded cluster paths and stale dataset Name in code/ in place and renamed convert_co1103.py to convert_lepeu_bids.py (zero files deleted).
+	- Replaced hardcoded cluster paths and stale dataset Name in code/ in place and renamed the conversion script cleanly (zero files deleted).
 	- Renamed README to README.md, added complete BIDS Directory layout, and removed absent path reference in CHANGES.
 
 1.0.7	2026-12-11
