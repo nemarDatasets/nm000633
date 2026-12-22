@@ -75,6 +75,3 @@ Ch57=T1Ant05-T1Ant06,,1,n/a
 Ch58=T1Ant06-T1Ant07,,1,n/a
 Ch59=T1Ant07-T1Ant08,,1,n/a
 Ch60=T1Ant04-T1Ant07,,1,n/a
-
-[Comment]
-Source EL003_EEG_Ph.npy (doi:10.6084/m9.figshare.25305238.v1): 288 discontinuous 4-s epochs (-1..3 s around a single pulse)

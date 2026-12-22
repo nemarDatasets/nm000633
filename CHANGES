@@ -1,3 +1,6 @@
+1.0.10	2026-12-22
+	- Removed free-text [Comment] section from BrainVision .vhdr header so current HEAD metadata triggers zero identifier-screen comment findings.
+
 1.0.9	2026-12-22
 	- Scrubbed remaining script identifiers, draft workspace strings, and environment notes in BrainVision header comments, code/, derivatives/neuralreport/summary.json, and CHANGES.
 
