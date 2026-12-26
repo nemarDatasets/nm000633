@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "description": "Stereo-EEG recordings from a single epilepsy patient (EL003) undergoing single-pulse electrical stimulation, comprising 288 four-second epochs (1 s before to 3 s after each pulse) across 60 bipolar SEEG channels sampled at 500 Hz. Stimulation was delivered on two bipolar pairs at varied intensities, with trial metadata including stimulated pair, intensity, condition, block and sleep state. The data are a BIDS conversion of the human subset (one patient) from the figshare release accompanying Lepeu et al. (2024) on the critical dynamics of hippocampal seizures. Signal units are not stated in the source release, and the mapping of condition codes 1/2/3 to BL/Fuma/Benzo is inferred from the authors' notebook. Seven trials have no row in the source trial table and are marked unlabelled.",
-  "methods_description": "Each trial is a 4-s epoch (1 s before to 3 s after a single electrical pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Stimulation intensities and conditions were taken from the authors' trial table.",
+  "description": "This dataset contains stereo-EEG recordings from a single epilepsy patient (EL003) undergoing single-pulse electrical stimulation. It includes 288 four-second epochs (1 s before to 3 s after each pulse) across 60 bipolar SEEG channels sampled at 500 Hz. Stimulation was delivered on two bipolar pairs at varied intensities and under different pharmacological conditions. The data are a BIDS conversion of the human subset of the data released with a study on the critical dynamics of hippocampal seizures.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial was stored as a 4-s epoch (1 s pre- to 3 s post-pulse) at 500 Hz across 60 bipolar SEEG channels. The 288 epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,7 +46,7 @@
     {
       "identifier": "10.1038/s41467-024-50504-9",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000633",
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "358c55d201249133e2f3532266badb2587bd7a1d9ee80a6ae7b2f9df0340b7a6"
+  "source_hash": "6948550c15483cb0912946fb44d677347cacffc062d19d5601266224674f263c"
 }
