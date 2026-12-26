@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Code_Lepeu_and_al.zip",
-  "description": "This dataset contains stereo-EEG recordings from one epilepsy patient (EL003) undergoing single-pulse electrical stimulation. It includes 60 bipolar SEEG channels sampled at 500 Hz and 288 four-second epochs, spanning 1 s before to 3 s after the pulse. Stimulation was delivered on two bipolar pairs at varied intensities. The data are a BIDS conversion of the human subset of the material accompanying a study of the critical dynamics of hippocampal seizures.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities (mA) across conditions. Epochs of 4 s (1 s pre-pulse to 3 s post-pulse) were recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch.",
+  "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
+  "description": "Stereo-EEG recordings from a single epilepsy patient (EL003) undergoing single-pulse electrical stimulation, comprising 288 four-second epochs (1 s before to 3 s after each pulse) across 60 bipolar SEEG channels sampled at 500 Hz. Stimulation was delivered on two bipolar pairs at varied intensities, with trial metadata including stimulated pair, intensity, condition, block and sleep state. The data are a BIDS conversion of the human subset (one patient) from the figshare release accompanying Lepeu et al. (2024) on the critical dynamics of hippocampal seizures. Signal units are not stated in the source release, and the mapping of condition codes 1/2/3 to BL/Fuma/Benzo is inferred from the authors' notebook. Seven trials have no row in the source trial table and are marked unlabelled.",
+  "methods_description": "Each trial is a 4-s epoch (1 s before to 3 s after a single electrical pulse) recorded at 500 Hz from 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Stimulation intensities and conditions were taken from the authors' trial table.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,7 +46,7 @@
     {
       "identifier": "10.1038/s41467-024-50504-9",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000633",
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d7b22b9f6875149855bf4e55ca6f8660292e757187a0a0cbc1d8ad6f4bd6b014"
+  "source_hash": "358c55d201249133e2f3532266badb2587bd7a1d9ee80a6ae7b2f9df0340b7a6"
 }
