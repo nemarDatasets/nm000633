@@ -1,3 +1,6 @@
+1.0.13	2026-12-26
+	- Aligned README.md version reference for the BrainVision [Comment] removal with CHANGES (1.0.10).
+
 1.0.12	2026-12-26
 	- Restored descriptive dataset Name and README.md heading (the upstream Figshare title Code_Lepeu_and_al.zip is shorter than the 25-character minimum).
 
