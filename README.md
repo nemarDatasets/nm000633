@@ -1,4 +1,4 @@
-# Code_Lepeu_and_al.zip
+# Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient
 
 Source: figshare 25305238 (doi:10.6084/m9.figshare.25305238.v1, CC BY 4.0), file Code_Lepeu_and_al_2024.zip, folder
 Code_Notebook/In_Vivo_human/Human_data: EL003_EEG_Ph.npy (time series), EL003_labels.xlsx (channel table),
