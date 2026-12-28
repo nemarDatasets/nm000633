@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient",
-  "description": "This dataset contains stereo-EEG recordings from a single epilepsy patient (EL003) undergoing single-pulse electrical stimulation. It includes 288 four-second epochs (1 s before to 3 s after each pulse) across 60 bipolar SEEG channels sampled at 500 Hz. Stimulation was delivered on two bipolar pairs at varied intensities and under different pharmacological conditions. The data are a BIDS conversion of the human subset of the data released with a study on the critical dynamics of hippocampal seizures.",
-  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial was stored as a 4-s epoch (1 s pre- to 3 s post-pulse) at 500 Hz across 60 bipolar SEEG channels. The 288 epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
+  "description": "This dataset contains stereo-EEG recordings from one epilepsy patient (EL003) undergoing single-pulse electrical stimulation. It includes 288 four-second epochs (1 s before to 3 s after each pulse) across 60 bipolar SEEG channels sampled at 500 Hz, with stimulation delivered on two bipolar pairs at varied intensities. It is a BIDS conversion of the human subset of the data accompanying a study of the critical dynamics of hippocampal seizures.",
+  "methods_description": "Single electrical pulses were delivered on two bipolar contact pairs at varied intensities. Each trial was cut into a 4-s epoch (1 s pre-stimulus to 3 s post-stimulus) at 500 Hz across 60 bipolar SEEG channels. Epochs were concatenated in trial order into one BrainVision run with a New Segment marker per epoch. Events record the stimulated pair, intensity, condition, block, sleep flag and clock hour.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,7 +46,7 @@
     {
       "identifier": "10.1038/s41467-024-50504-9",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000633",
@@ -65,7 +65,7 @@
     "ieeg"
   ],
   "sizes": [
-    "132 MB (4 files)"
+    "132 MB (2 files)"
   ],
   "formats": [
     ".eeg",
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6948550c15483cb0912946fb44d677347cacffc062d19d5601266224674f263c"
+  "source_hash": "d6b59edc3dd9b24a1ccde857bda8aaf10dce00346b1110b673df26f6006315b2"
 }
