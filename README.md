@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000633-blue)](https://doi.org/10.82901/nemar.nm000633)
+
 # Single-pulse electrical stimulation stereo-EEG epochs from one epilepsy patient
 
 Source: figshare 25305238 (doi:10.6084/m9.figshare.25305238.v1, CC BY 4.0), file Code_Lepeu_and_al_2024.zip, folder
